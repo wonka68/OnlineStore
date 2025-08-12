@@ -1,0 +1,20 @@
+﻿[
+	{
+		"Id": "P001",
+		"Name": "Laptop",
+		"Price": 999.99,
+		"IsDiscounted": false
+	},
+	{
+		"Id": "P002",
+		"Name": "Headphones",
+		"Price": 199.99,
+		"IsDiscounted": true
+	},
+	{
+		"Id": "P003",
+		"Name": "Mouse",
+		"Price": 49.99,
+		"IsDiscounted": false
+	}
+]

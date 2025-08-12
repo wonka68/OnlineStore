@@ -1,0 +1,66 @@
+@OnlineStore.API_HostAddress = http://localhost:5176
+
+###
+
+POST {{OnlineStore.API_HostAddress}}/store/add
+Content-Type: application/json
+Accept: application/json
+
+{
+   "productId": "P001",
+   "quantity": 1
+}
+
+###
+
+GET {{OnlineStore.API_HostAddress}}/store/total
+Accept: application/json
+
+###
+# --------------
+
+POST {{OnlineStore.API_HostAddress}}/store/discount
+Content-Type: application/json
+Accept: application/json
+
+{
+   "code": "SUMMER25",
+   "percentage": 10
+}
+
+###
+
+POST {{OnlineStore.API_HostAddress}}/store/add
+Content-Type: application/json
+Accept: application/json
+
+{
+   "productId": "P001",
+   "quantity": 1
+}
+
+###
+
+GET {{OnlineStore.API_HostAddress}}/store/total
+Accept: application/json
+
+###
+# --------------
+
+POST {{OnlineStore.API_HostAddress}}/store/add-multiple
+Content-Type: application/json
+Accept: application/json
+
+[{
+   "productId": "P001",
+   "quantity": 1
+},
+{
+   "productId": "P002",
+   "quantity": 1
+}]
+
+###
+
+DELETE {{OnlineStore.API_HostAddress}}/store/remove/P001
+
